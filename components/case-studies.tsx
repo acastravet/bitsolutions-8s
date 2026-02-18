@@ -29,6 +29,14 @@ const cases = [
       "Built a PCI-compliant microservices platform handling multi-currency payment processing, reconciliation, and real-time fraud detection for a European fintech startup.",
     tags: ["Java", "Spring Boot", "gRPC", "GCP", "PostgreSQL"],
   },
+  {
+    title: "AI-Powered Document Processing Pipeline",
+    metric: "85% Time Saved",
+    industry: "SaaS",
+    description:
+      "Designed a RAG-based document intelligence system that automates extraction, classification, and summarization of thousands of contracts per day, reducing manual review time by 85%.",
+    tags: ["LLM", "RAG", "Python", "Vector DB", "Kubernetes"],
+  },
 ]
 
 export function CaseStudies() {
@@ -59,7 +67,7 @@ export function CaseStudies() {
           </Button>
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {cases.map((item) => (
             <Card
               key={item.title}

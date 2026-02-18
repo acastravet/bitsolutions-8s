@@ -135,10 +135,10 @@ export function ContactForm() {
                 <div className="flex flex-col gap-0.5">
                   <span className="text-sm font-medium text-foreground">Phone</span>
                   <a
-                    href="tel:+00-000-000-0000"
+                    href="tel:+353897059286"
                     className="text-sm text-muted-foreground hover:text-primary"
                   >
-                    +00-000-000-0000
+                    +353 89 705 9286
                   </a>
                 </div>
               </div>
@@ -148,7 +148,7 @@ export function ContactForm() {
                 <div className="flex flex-col gap-0.5">
                   <span className="text-sm font-medium text-foreground">Office</span>
                   <span className="text-sm text-muted-foreground">
-                    City, Country
+                    Dublin, Ireland
                   </span>
                 </div>
               </div>

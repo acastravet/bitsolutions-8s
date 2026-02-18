@@ -2,6 +2,7 @@ import {
   Server,
   Cloud,
   Layout,
+  BrainCircuit,
   Gamepad2,
   Building2,
   Landmark,
@@ -36,6 +37,19 @@ const services = [
       "AWS & GCP cloud architecture",
     ],
     tags: ["AWS", "GCP", "Docker", "K8s", "Terraform"],
+  },
+  {
+    icon: BrainCircuit,
+    title: "AI & Intelligent Automation",
+    description:
+      "Production-ready AI integrations that automate workflows, extract insights, and enhance decision-making.",
+    bullets: [
+      "LLM integration (OpenAI, Claude, open-source)",
+      "RAG pipelines & vector search",
+      "ML model serving & inference APIs",
+      "Intelligent chatbots & document processing",
+    ],
+    tags: ["LLM", "RAG", "Python", "LangChain", "Vector DB"],
   },
   {
     icon: Layout,
@@ -95,13 +109,13 @@ export function Services() {
             What We Build
           </h2>
           <p className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground">
-            Full-spectrum engineering from backend architecture to pixel-perfect landing
-            pages, optimized for performance and conversion.
+            Full-spectrum engineering from backend architecture and AI automation to
+            pixel-perfect landing pages, optimized for performance and conversion.
           </p>
         </div>
 
         {/* Core services */}
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => (
             <Card
               key={service.title}

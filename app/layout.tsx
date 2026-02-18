@@ -13,15 +13,20 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'Business & IT Solutions SRL — Java & Scala Backend Experts | Landing Pages',
+  title: 'Business & IT Solutions SRL — Java & Scala Backend, AI Automation & Landing Pages',
   description:
-    'Enterprise Java & Scala backend engineers. High-performance microservices, cloud DevOps, and conversion-focused landing pages for construction, iGaming, fintech & SMBs.',
+    'Enterprise Java & Scala backend engineers. AI-powered automation, high-performance microservices, cloud DevOps, and conversion-focused landing pages for construction, iGaming, fintech & SMBs.',
   keywords: [
     'Java backend',
     'Scala backend',
     'microservices',
     'API development',
     'cloud DevOps',
+    'AI automation',
+    'LLM integration',
+    'RAG pipeline',
+    'machine learning',
+    'intelligent chatbots',
     'landing page design',
     'construction landing pages',
     'iGaming development',
@@ -32,9 +37,9 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://businessit.example/' },
   openGraph: {
-    title: 'Business & IT Solutions SRL — Java & Scala Backend Experts | Landing Pages',
+    title: 'Business & IT Solutions SRL — Java & Scala Backend, AI Automation & Landing Pages',
     description:
-      'Enterprise Java & Scala backend engineers. High-performance microservices, cloud DevOps, and conversion-focused landing pages for construction, iGaming, fintech & SMBs.',
+      'Enterprise Java & Scala backend engineers. AI-powered automation, high-performance microservices, cloud DevOps, and conversion-focused landing pages for construction, iGaming, fintech & SMBs.',
     url: 'https://businessit.example/',
     siteName: 'Business & IT Solutions SRL',
     type: 'website',
@@ -43,9 +48,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Business & IT Solutions SRL — Java & Scala Backend Experts',
+    title: 'Business & IT Solutions SRL — Backend, AI & Landing Pages',
     description:
-      'Enterprise Java & Scala backend engineers. High-performance microservices, cloud DevOps, and conversion-focused landing pages.',
+      'Enterprise Java & Scala backend engineers. AI-powered automation, high-performance microservices, cloud DevOps, and conversion-focused landing pages.',
     images: ['https://businessit.example/og-image.webp'],
   },
 }
@@ -58,11 +63,11 @@ const jsonLd = {
       name: 'Business & IT Solutions SRL',
       url: 'https://businessit.example/',
       logo: 'https://businessit.example/logo.webp',
-      telephone: '+00-000-000-0000',
+      telephone: '+353897059286',
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'City',
-        addressCountry: 'Country',
+        addressLocality: 'Dublin',
+        addressCountry: 'IE',
       },
       sameAs: [
         'https://linkedin.com/company/businessit-solutions',
@@ -88,6 +93,13 @@ const jsonLd = {
       provider: { '@type': 'Organization', name: 'Business & IT Solutions SRL' },
       description: 'CI/CD pipelines, Docker, Kubernetes, Terraform, AWS & GCP cloud infrastructure, monitoring and observability.',
       serviceType: 'Cloud Infrastructure',
+    },
+    {
+      '@type': 'Service',
+      name: 'AI & Intelligent Automation',
+      provider: { '@type': 'Organization', name: 'Business & IT Solutions SRL' },
+      description: 'Production-ready AI integrations including LLM-powered chatbots, RAG pipelines, document processing, and ML inference APIs.',
+      serviceType: 'Artificial Intelligence',
     },
     {
       '@type': 'Service',
