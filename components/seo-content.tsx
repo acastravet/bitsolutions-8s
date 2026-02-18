@@ -10,18 +10,19 @@ export function SeoContent() {
             id="about-heading"
             className="text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl"
           >
-            Enterprise Backend Engineering & Conversion-Focused Landing Pages
+            Enterprise Backend Engineering, AI Automation & Conversion-Focused Landing Pages
           </h2>
 
           <div className="flex flex-col gap-6 text-base leading-relaxed text-muted-foreground">
             <p>
               Business & IT Solutions SRL is a specialized software engineering firm
-              delivering enterprise-grade backend systems and high-converting landing
-              pages for organizations across iGaming, construction, fintech, ecommerce,
-              and SaaS industries. Our core team of Java and Scala engineers brings
-              deep expertise in building microservices architectures, event-driven
-              systems, and cloud-native platforms that operate at scale with
-              sub-second latency and 99.99% uptime.
+              delivering enterprise-grade backend systems, AI-powered automation, and
+              high-converting landing pages for organizations across iGaming,
+              construction, fintech, ecommerce, and SaaS industries. Our core team of
+              Java and Scala engineers brings deep expertise in building microservices
+              architectures, event-driven systems, LLM-integrated workflows, and
+              cloud-native platforms that operate at scale with sub-second latency
+              and 99.99% uptime.
             </p>
 
             <h3 className="text-xl font-semibold text-foreground">
@@ -51,6 +52,23 @@ export function SeoContent() {
               zero-downtime with automated rollback capabilities. Our infrastructure
               designs optimize for cost efficiency while maintaining the performance
               and reliability guarantees your business demands.
+            </p>
+
+            <h3 className="text-xl font-semibold text-foreground">
+              AI & Intelligent Automation
+            </h3>
+            <p>
+              We help businesses integrate AI into their existing systems -- not as
+              a buzzword, but as a practical tool that saves time and money.
+              Our team builds production-grade LLM integrations using OpenAI,
+              Anthropic Claude, and open-source models, connecting them to your data
+              through retrieval-augmented generation (RAG) pipelines and vector
+              databases. From intelligent chatbots that handle customer inquiries
+              around the clock to document processing systems that extract, classify,
+              and summarize thousands of files per day, we deliver AI solutions that
+              run reliably at scale. We also build custom ML inference APIs, automated
+              content generation workflows, and predictive analytics pipelines that
+              integrate seamlessly with your Java or Scala backends.
             </p>
 
             <h3 className="text-xl font-semibold text-foreground">

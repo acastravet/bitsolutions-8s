@@ -32,18 +32,18 @@ const posts = [
     href: "/blog/scaling-betting-platforms",
   },
   {
-    title: "Landing Page SEO Checklist for Contractors",
+    title: "Building RAG Pipelines for Enterprise Document Search",
     description:
-      "The essential SEO checklist every contractor needs to rank locally and drive organic leads from search engines.",
-    tags: ["SEO", "Construction", "Local SEO"],
-    href: "/blog/seo-checklist-contractors",
+      "A practical guide to building retrieval-augmented generation systems that make internal knowledge searchable and actionable.",
+    tags: ["AI", "RAG", "LLM"],
+    href: "/blog/rag-pipelines-enterprise",
   },
   {
-    title: "Event-Driven Architecture with Kafka and Scala",
+    title: "Integrating LLMs into Existing Java Backends",
     description:
-      "Building fault-tolerant event pipelines with Apache Kafka and Scala for real-time data processing at scale.",
-    tags: ["Kafka", "Scala", "Event-Driven"],
-    href: "/blog/event-driven-kafka-scala",
+      "How to add AI-powered features like summarization, classification, and chatbots to production Java microservices without a full rewrite.",
+    tags: ["AI", "Java", "LLM Integration"],
+    href: "/blog/llm-java-backend-integration",
   },
 ]
 

@@ -28,7 +28,7 @@ export function Hero() {
           {/* Text content */}
           <div className="flex max-w-2xl flex-1 flex-col gap-6">
             <p className="text-sm font-medium uppercase tracking-widest text-primary">
-              Backend Engineering &middot; Cloud &middot; Web Design
+              Backend Engineering &middot; AI &amp; Automation &middot; Cloud &middot; Web Design
             </p>
             <h1
               id="hero-heading"
@@ -37,8 +37,8 @@ export function Hero() {
               We Build the Systems Behind Your Fastest-Growing Products
             </h1>
             <p className="max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
-              Reliable microservices, scalable cloud infrastructure, and landing pages
-              that convert -- engineered by a team that ships production code every day.
+              Reliable microservices, AI-powered automation, scalable cloud infrastructure,
+              and landing pages that convert -- engineered by a team that ships production code every day.
             </p>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
