@@ -63,11 +63,11 @@ const jsonLd = {
       name: 'Business & IT Solutions SRL',
       url: 'https://businessit.example/',
       logo: 'https://businessit.example/logo.webp',
-      telephone: '+00-000-000-0000',
+      telephone: '+353897059286',
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'City',
-        addressCountry: 'Country',
+        addressLocality: 'Dublin',
+        addressCountry: 'IE',
       },
       sameAs: [
         'https://linkedin.com/company/businessit-solutions',

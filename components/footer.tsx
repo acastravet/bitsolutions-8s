@@ -22,6 +22,7 @@ const legalLinks = [
 
 const serviceLinks = [
   { label: "Backend Engineering", href: "/services/backend" },
+  { label: "AI & Automation", href: "/services/ai-automation" },
   { label: "Cloud & DevOps", href: "/services/devops" },
   { label: "Landing Pages", href: "/services/landing-pages" },
 ]
@@ -40,8 +41,9 @@ export function Footer() {
               <span className="text-sm font-medium text-primary">Solutions</span>
             </div>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Enterprise-grade backend engineering and conversion-focused landing pages.
-              Privacy-first. Performance-obsessed.
+              Dublin-based with a nearshore engineering branch -- delivering
+              enterprise-grade backend, AI, and landing page solutions at the best
+              cost-to-quality ratio in the market.
             </p>
             <div className="flex items-center gap-4">
               <a

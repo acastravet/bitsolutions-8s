@@ -124,14 +124,22 @@ export function SeoContent() {
               Organizations choose us because we combine deep technical expertise
               with business-outcome focus. We do not just write code; we engineer
               systems that support your growth, reduce operational costs, and
-              create measurable competitive advantages. Our engagement models are
-              flexible, from fixed-price project delivery to dedicated retainer
-              teams, and every engagement includes transparent communication,
-              weekly progress reports, and a commitment to delivering on time and
-              within budget. Whether you need a high-throughput Scala backend for
-              a betting platform, a secure Java microservices architecture for
-              fintech, or a landing page that generates three times more leads for
-              your construction business, Business & IT Solutions SRL is the
+              create measurable competitive advantages. Headquartered in Dublin,
+              Ireland, we also operate a nearshore engineering branch that allows
+              us to offer the best cost-to-quality ratio in the market. Our clients
+              get senior-level engineers working in a compatible timezone at a
+              fraction of the cost of local hiring -- without sacrificing
+              communication, code quality, or delivery speed.
+            </p>
+            <p>
+              Our engagement models are flexible, from fixed-price project delivery
+              to dedicated retainer teams, and every engagement includes transparent
+              communication, weekly progress reports, and a commitment to delivering
+              on time and within budget. Whether you need a high-throughput Scala
+              backend for a betting platform, a secure Java microservices
+              architecture for fintech, AI-powered automation for document
+              processing, or a landing page that generates three times more leads
+              for your construction business, Business & IT Solutions SRL is the
               engineering partner built to deliver.
             </p>
           </div>

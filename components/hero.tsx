@@ -1,7 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Shield, Zap, Lock } from "lucide-react"
+import { Shield, Zap, Lock, Globe } from "lucide-react"
 
 export function Hero() {
   return (
@@ -63,6 +63,10 @@ export function Hero() {
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Zap className="h-4 w-4 text-primary" aria-hidden="true" />
                 <span>99.9% Uptime SLA</span>
+              </div>
+              <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <Globe className="h-4 w-4 text-primary" aria-hidden="true" />
+                <span>Nearshore &middot; Best Cost/Quality</span>
               </div>
             </div>
           </div>
