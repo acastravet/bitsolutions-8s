@@ -122,10 +122,10 @@ export function ContactForm() {
                 <div className="flex flex-col gap-0.5">
                   <span className="text-sm font-medium text-foreground">Email</span>
                   <a
-                    href="mailto:hello@businessit.example"
+                    href="mailto:contact@bitsoluctions.com"
                     className="text-sm text-muted-foreground hover:text-primary"
                   >
-                    hello@businessit.example
+                    contact@bitsoluctions.com
                   </a>
                 </div>
               </div>

@@ -27,15 +27,18 @@ export function Hero() {
         <div className="flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:gap-16">
           {/* Text content */}
           <div className="flex max-w-2xl flex-1 flex-col gap-6">
+            <p className="text-sm font-medium uppercase tracking-widest text-primary">
+              Backend Engineering &middot; Cloud &middot; Web Design
+            </p>
             <h1
               id="hero-heading"
-              className="text-balance text-4xl font-bold leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl"
+              className="text-balance text-3xl font-bold leading-tight tracking-tight text-foreground md:text-4xl lg:text-5xl"
             >
-              Enterprise Java & Scala Backend & Conversion Landing Pages
+              We Build the Systems Behind Your Fastest-Growing Products
             </h1>
-            <p className="max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl">
-              We engineer high-performance microservices, cloud-native infrastructure, and
-              conversion-focused landing pages that drive measurable results for enterprise teams.
+            <p className="max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
+              Reliable microservices, scalable cloud infrastructure, and landing pages
+              that convert -- engineered by a team that ships production code every day.
             </p>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
