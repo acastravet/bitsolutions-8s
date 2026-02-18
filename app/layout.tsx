@@ -71,7 +71,7 @@ const jsonLd = {
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'sales',
-        email: 'hello@businessit.example',
+        email: 'contact@bitsoluctions.com',
         availableLanguage: ['English'],
       },
     },
