@@ -1,16 +1,35 @@
+import { Navbar } from "@/components/navbar"
+import { Hero } from "@/components/hero"
+import { Services } from "@/components/services"
+import { Process } from "@/components/process"
+import { CaseStudies } from "@/components/case-studies"
+import { Testimonials } from "@/components/testimonials"
+import { ContactForm } from "@/components/contact-form"
+import { BlogTeaser } from "@/components/blog-teaser"
+import { Footer } from "@/components/footer"
+import { SeoContent } from "@/components/seo-content"
+
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center font-sans">
-      <main className="flex w-full max-w-3xl flex-col items-center gap-8 px-6 py-16 text-center sm:items-start sm:text-left">
-        <div className="flex flex-col gap-4">
-          <h1 className="text-4xl font-bold tracking-tight">
-            bitsolutions
-          </h1>
-          <p className="max-w-md text-lg text-muted-foreground">
-            To get started, send a prompt or modify this page directly.
-          </p>
-        </div>
+    <>
+      <a
+        href="#hero"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
+      >
+        Skip to main content
+      </a>
+      <Navbar />
+      <main id="main">
+        <Hero />
+        <Services />
+        <Process />
+        <CaseStudies />
+        <Testimonials />
+        <ContactForm />
+        <BlogTeaser />
+        <SeoContent />
       </main>
-    </div>
-  );
+      <Footer />
+    </>
+  )
 }

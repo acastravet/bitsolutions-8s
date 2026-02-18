@@ -1,32 +1,102 @@
-import type { Metadata } from 'next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import type { Metadata, Viewport } from 'next'
+import { Inter, JetBrains_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrains-mono' })
+
+export const viewport: Viewport = {
+  themeColor: '#0f1a2e',
+  width: 'device-width',
+  initialScale: 1,
+}
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+  title: 'Business & IT Solutions SRL — Java & Scala Backend Experts | Landing Pages',
+  description:
+    'Enterprise Java & Scala backend engineers. High-performance microservices, cloud DevOps, and conversion-focused landing pages for construction, iGaming, fintech & SMBs.',
+  keywords: [
+    'Java backend',
+    'Scala backend',
+    'microservices',
+    'API development',
+    'cloud DevOps',
+    'landing page design',
+    'construction landing pages',
+    'iGaming development',
+    'betting software backend',
+    'conversion optimization',
+    'performance tuning',
+  ],
+  robots: { index: true, follow: true },
+  alternates: { canonical: 'https://businessit.example/' },
+  openGraph: {
+    title: 'Business & IT Solutions SRL — Java & Scala Backend Experts | Landing Pages',
+    description:
+      'Enterprise Java & Scala backend engineers. High-performance microservices, cloud DevOps, and conversion-focused landing pages for construction, iGaming, fintech & SMBs.',
+    url: 'https://businessit.example/',
+    siteName: 'Business & IT Solutions SRL',
+    type: 'website',
+    locale: 'en_US',
+    images: [{ url: 'https://businessit.example/og-image.webp', width: 1200, height: 630, alt: 'Business & IT Solutions SRL' }],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Business & IT Solutions SRL — Java & Scala Backend Experts',
+    description:
+      'Enterprise Java & Scala backend engineers. High-performance microservices, cloud DevOps, and conversion-focused landing pages.',
+    images: ['https://businessit.example/og-image.webp'],
+  },
+}
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      name: 'Business & IT Solutions SRL',
+      url: 'https://businessit.example/',
+      logo: 'https://businessit.example/logo.webp',
+      telephone: '+00-000-000-0000',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'City',
+        addressCountry: 'Country',
+      },
+      sameAs: [
+        'https://linkedin.com/company/businessit-solutions',
+        'https://github.com/businessit-solutions',
+      ],
+      contactPoint: {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        email: 'hello@businessit.example',
+        availableLanguage: ['English'],
+      },
+    },
+    {
+      '@type': 'Service',
+      name: 'Backend Development',
+      provider: { '@type': 'Organization', name: 'Business & IT Solutions SRL' },
+      description: 'Enterprise-grade Java & Scala backend engineering, microservices architecture, REST & gRPC APIs, and Kafka event streaming.',
+      serviceType: 'Software Development',
+    },
+    {
+      '@type': 'Service',
+      name: 'Cloud & DevOps',
+      provider: { '@type': 'Organization', name: 'Business & IT Solutions SRL' },
+      description: 'CI/CD pipelines, Docker, Kubernetes, Terraform, AWS & GCP cloud infrastructure, monitoring and observability.',
+      serviceType: 'Cloud Infrastructure',
+    },
+    {
+      '@type': 'Service',
+      name: 'Landing Page Design',
+      provider: { '@type': 'Organization', name: 'Business & IT Solutions SRL' },
+      description: 'Conversion-focused responsive landing pages with SEO optimization, A/B testing, and performance tuning.',
+      serviceType: 'Web Design',
+    },
+  ],
 }
 
 export default function RootLayout({
@@ -35,7 +105,16 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
+      <head>
+        <link rel="canonical" href="https://businessit.example/" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
       <body className="font-sans antialiased">
         {children}
         <Analytics />
